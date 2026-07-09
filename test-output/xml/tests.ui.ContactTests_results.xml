@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Dino-Game-Bot-Selenium"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="522.989">
+    <properties></properties>
+
+
+
+            <testcase
+                name="verifySuccessfulNavigationToLinkedinProfile"
+                time="522.989"
+                classname="tests.ui.ContactTests">
+            </testcase>
+</testsuite>

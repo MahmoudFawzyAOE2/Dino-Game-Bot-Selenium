@@ -1,0 +1,1 @@
+{"uuid":"0145f6df-1a8a-4656-a610-d078501e5b57","name":"tests.ui.ContactTests","children":["74fd02b6-8c94-4c6a-8b50-90e956091277"],"befores":[{"name":"setUp","status":"broken","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1782912388037,"stop":1782912388038}],"afters":[],"start":1782912388018,"stop":1782912388066}
